@@ -1,58 +1,83 @@
-// Დაბეჭდეთ რიცხვები 2 დან 8 მდე
-for (let i = 2; i <= 8; i++) {
-    console.log(i);
+//1. დაწერეთ ფუნქცია რომელსაც გადასცემ ორ რიცხვს (m,n)
+//  და დააბრუნებს რომელიც მეტია იმ რიცხვს ,
+//  თუ რიცხვები ტოლია დააბრუნებს 0 -ს
+function numbers(m, n) {
+    if (m > n) {
+        console.log(m)
+    } else if (m < n) {
+        console.log(n)
+    } else {
+        console.log(0)
+    }
 }
-// // 5 დან 35 - ის ჩათვლით დაბეჭდეთ ყოველი მეოთხე რიცხვი (უნდა დაიბეჭდოს 5,9,13…)
-for (let i=5; i<=35; i+=4) {
-    console.log(i);
-for (let i=3; i<8; i++) * i++ {
-    console.log(i);
+numbers(7, 5)
+numbers(7, 9)
+numbers(7, 7)
+//2. დაწერეთ ფუნქცია რომელსაც გადასცემთ ორ ცვლადს(რიცხვს), 
+// დააბრუნეთ რიცხვების ჯამი
+function twoNumbers(a, b) {
+    return a + b
 }
-// დაბეჭდეთ 3 დან 8 მდე რიცხვების ნამრავლი
-let product = 1;
-for (let i = 3; i < 8; i++) {
-    product *= i;
+console.log(twoNumbers(5, 7))
+// 3. დაწერეთ ფუნქცია რომელიც დააბეჭდავს თქვენ სახელს და გვარს
+//  ( ფუნქციას არ აქვს პარამეტრი)
+function myName() {
+    console.log("ნათია გაბელაია")
 }
-// console.log(product);
-//Გამოაცხადეთ ობიექტი person რომელსაც აქვს firstName, 
-// lastName, age და 
-// დაბეჭდეთ person-სრული სახელი ( სახელი და გვარი)
-const person = { firstName: "Natia", 
-    lastName: "Gabelaia", 
-    age: 29 
-};
-console.log(person.firstName + " " + person.lastName);
-//დაბეჭდეთ ბონუსი: თუ 
-// ხელფასი არის 1000 - ბონუსი ხელფასის 20%
-// ხელფასი არის 1000 დან 2000მდე  - ბონუსი ხელფასის 10%
-//ხელფასი არის 2000 დან 5000მდე  - ბონუსი ხელფასის 5%
-//თუ ხელფასი 5000 მეტია - ბონუსი არის 0
-let salary = 8000
-if (salary === 1000) {
-    bonus = salary * 0.2;
-} else if (salary > 1000 && salary < 2000) {
-    bonus = salary * 0.1;
-} else if (salary > 2000 && salary < 5000) {
-    bonus = salary * 0.05;
-} else if (salary > 5000) {
-    bonus = 0;
+myName()
+//4. დაწერეთ ფუნქცია ორი პარამეტრით : firstname და lastname
+//  დააბრუნეთ სრული სახელი და დაბეჭდეთ
+//  ( ფუნქცია აბრუნებს სრულ სახელს და ფუნქციის გარეთ ბეჭდავთ
+function fullName(firstName, lastName) {
+    return firstName + " " + lastName;
 }
-console.log(bonus);
-//დაწერეთ მასივი fruits ელემენტებით ["Apple", "Banana", "Orange"];
-//  დაბეჭდეთ მასივის თითოეული წევრი.
-const fruits = ["Apple", "Banana", "Orange"];
-for (let i = 0; i < fruits.length; i++) {
-    console.log(fruits[i]);
+
+console.log(fullName("Natia", "Gabelaia"));
+//5. Დაწერეთ ფუნქცია რომელსაც გადასცემთ ერთ რიცხვს (n)
+//  და ფუნქციამ უნდა დააბრუნოს 1 დან ამ რიცხვამდე  (n-მდე) რიცხვების ნამრავლი
+//  ( ანუ თუ რიცხვი არის 3 ფუნქციამ უნდა დააბრუნოს 1*2*3 -ის მნიშვნელობა,
+//  დაგჭირდებათ ახალი ცვლადის გამოცხადება ფუნქციის შიგნით
+//  რომელსაც მიანიჭებთ ნამრავლის მნიშვნელობას.
+//  Პ.ს. გამოიყენეთ თქვენთვის სასურველი ციკლი)
+function multiplyNumbers(n) {
+    let a = 1;
+    for (let i = 1; i < n; i++) {
+        a = a * i
+    }
+    return a;
 }
-//დაამატეთ Grapes მასივში თავში და Pineapples ბოლოში
-//  დაბეჭდეთ fruits
-const fruits = ["Apple", "Banana", "Orange"];
-fruits.unshift("Grapes");
-fruits.push("Pineapples");
-console.log(fruits);
-//დაბეჭდეთ 1 დან 34 მდე რიცხვების ჯამი
-let sum = 0;
-for (let i = 1; i <34; i++) {
-    sum += i;
+console.log(multiplyNumbers(3))
+console.log(multiplyNumbers(4))
+//Შემდეგი დავალებებისთვის გამოიყენეთ :ობიექტი student - 
+// რომელსაც აქვს შემდეგი properties: firstName, lastName, age, scores (scores არის შემდეგი რიცხვების მასივი: 4,7,5,3,2)
+// და მეთოდი fullName რომელიც აბრუნებს სტუდენტის სრულ სახელს
+//  ( ობიექტი შეიცავს მეთოდს, ცალკე ფუნქციად არ უნდა დაწეროთ ) 
+//6. დაბეჭდეთ  სტუდენტის სრული სახელი და ასაკი
+//  (სახელი+გვარი+ასაკი  გამოიყენეთ student ობიექტის მეთოდი)
+const student= {
+    firstName: "Natia",
+    lastName: "Gabel",
+    age: 30,
+    scores: [4,7,5,3,2],
+    fullName: function(){
+        return this.firstName + " " + this.lastName
+    }
+
 }
-console.log(sum);
+console.log(student.fullName() + " " +student.age)
+//7. Დაწერეთ ფუნქცია რომელსაც გადასცემთ სტუდენტის ქულებს ( scores)
+//  და ფუნქცია დააბრუნებს  ქულების ჯამს
+function sumScores(scores) {
+    let sum = 0;
+
+    for (let i = 0; i < scores.length; i++) {
+        sum = sum + scores[i];
+    }
+
+    return sum;
+}
+
+console.log(sumScores(student.scores));
+//8. დაბეჭდეთ სტუდენტის სახელი და ასაკი ცალცალკე(ფუნქციისა და მეთოდის გარეშე)
+console.log(student.firstName);
+console.log(student.age);
