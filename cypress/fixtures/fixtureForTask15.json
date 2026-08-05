@@ -1,0 +1,23 @@
+{
+    "userName":"Natia",
+    "email":"userTest25@gmail.com",
+    "password":"12345",
+    "day":"20",
+    "month":"October",
+    "year":"2000",
+    "first_name":"Natia",
+    "last_name":"Gabelaia",
+    "company":"Smart Academy",
+    "address":"Rustaveli 10",
+    "address2":"Chavchavadze 20",
+    "country":"Canada",
+    "state":"Canada",
+    "city":"Toronto",
+    "zipcode":"54321",
+    "mobile_number":"+775 85 95 19",
+    "incorrectemail":"userTest26@gmail.com",
+    "incorrectpassword":"789"
+
+
+
+}
